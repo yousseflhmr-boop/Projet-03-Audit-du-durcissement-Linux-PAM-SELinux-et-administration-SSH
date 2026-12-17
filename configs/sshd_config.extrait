@@ -1,0 +1,7 @@
+# Extrait des directives ajoutées/modifiées dans /etc/ssh/sshd_config
+# (le reste du fichier est la configuration par défaut de Rocky Linux 9.9 Minimal)
+
+PermitRootLogin no
+PubkeyAuthentication yes
+PasswordAuthentication no
+AllowUsers labadmin labuser1

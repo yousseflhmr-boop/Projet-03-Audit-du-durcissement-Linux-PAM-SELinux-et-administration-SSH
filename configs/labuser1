@@ -1,0 +1,3 @@
+# /etc/sudoers.d/labuser1
+# Règle nominative : labuser1 ne peut exécuter que ces deux commandes précises.
+labuser1 ALL=(ALL) /usr/bin/systemctl status sshd, /usr/bin/whoami

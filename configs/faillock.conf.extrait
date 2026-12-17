@@ -1,0 +1,9 @@
+# Extrait de /etc/security/faillock.conf
+# (toutes les autres options restent aux valeurs par défaut, commentées)
+
+deny = 3
+unlock_time = 60
+# Valeur réduite à 60s à des fins de démonstration en laboratoire.
+# Recommandation en production : unlock_time >= 600 (10 minutes).
+
+# Activé via : authselect select minimal with-faillock --force
