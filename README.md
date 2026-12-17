@@ -7,6 +7,27 @@ et l'application effective de SELinux.
 
 **Auteur** : Lahmar Youssef
 
+## Sommaire
+ 
+- [Machine virtuelle de test (prête à l'emploi)](#machine-virtuelle-de-test-prête-à-lemploi)
+- [1. Contexte et objectifs](#1-contexte-et-objectifs)
+- [2. Architecture mise en place](#2-architecture-mise-en-place)
+- [3. Méthodologie d'audit](#3-méthodologie-daudit)
+- [4. Outils utilisés](#4-outils-utilisés)
+- [5. Tests effectués et résultats](#5-tests-effectués-et-résultats)
+  - [5.1 Configuration SSH](#51-configuration-ssh)
+  - [5.2 Restriction des privilèges sudo](#52-restriction-des-privilèges-sudo)
+  - [5.3 Verrouillage de compte PAM (pam_faillock)](#53-verrouillage-de-compte-pam-pam_faillock)
+  - [5.4 SELinux](#54-selinux)
+  - [5.5 Audit des services réseau et du pare-feu](#55-audit-des-services-réseau-et-du-pare-feu)
+  - [5.6 Script d'audit automatisé](#56-script-daudit-automatisé)
+  - [5.7 Préparation de la machine virtuelle](#57-préparation-de-la-machine-virtuelle)
+- [6. Vulnérabilités identifiées](#6-vulnérabilités-identifiées-état-initial-avant-durcissement)
+- [7. Recommandations](#7-recommandations)
+- [8. Résumé des contrôles effectués](#8-résumé-des-contrôles-effectués)
+- [9. Rejouer l'audit](#9-rejouer-laudit)
+- [10. Lien du dépôt GitHub du projet](#10-lien-du-dépôt-github-du-projet)
+ 
 ---
 
 ## Machine virtuelle de test (prête à l'emploi)
